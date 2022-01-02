@@ -1,0 +1,1 @@
+![UML Diagram](https://github.com/Juansero29/Loop/blob/main/docs/uml.svg)
